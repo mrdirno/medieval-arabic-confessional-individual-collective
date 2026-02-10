@@ -1,0 +1,72 @@
+{
+  "book_id": "medieval-arabic-confessional-individual-collective",
+  "title": "The Hush Between Letters",
+  "tagline": "In a city of whispers, a copyist transcribes a dangerous confession that blurs the line between a man's sin and a civilization's memory.",
+  "target_words": 65270,
+  "actual_words": 65270,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "Memory and Erasure",
+    "The Scribe's Complicity",
+    "Confession as Survival",
+    "The Individual Versus Collective History"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Ink of a Sinner",
+      "words": 5933
+    },
+    {
+      "ch": 2,
+      "title": "Three Measured Strikes",
+      "words": 5933
+    },
+    {
+      "ch": 3,
+      "title": "A Sanctuary of Shadows",
+      "words": 5933
+    },
+    {
+      "ch": 4,
+      "title": "The Map of Absence",
+      "words": 5933
+    },
+    {
+      "ch": 5,
+      "title": "The City That Held Its Breath",
+      "words": 5933
+    },
+    {
+      "ch": 6,
+      "title": "A Blasphemy in Stone",
+      "words": 5933
+    },
+    {
+      "ch": 7,
+      "title": "The Censor's Full Stop",
+      "words": 5933
+    },
+    {
+      "ch": 8,
+      "title": "The Hush Between Letters",
+      "words": 5933
+    },
+    {
+      "ch": 9,
+      "title": "Excavating a Covenant",
+      "words": 5933
+    },
+    {
+      "ch": 10,
+      "title": "The Echo of a Cut Word",
+      "words": 5933
+    },
+    {
+      "ch": 11,
+      "title": "The Well of Spring-Fed Stories",
+      "words": 5933
+    }
+  ]
+}
